@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Путешествия по России</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="#about" class="nav-link">О проекте</a></li>
+                <li><a href="#destinations" class="nav-link">Направления</a></li>
+                <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                <li><a href="#planning" class="nav-link">Планирование</a></li>
+                <li><a href="#contacts" class="nav-link">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-content">
+                <h2 class="section-title">О проекте</h2>
+                <p class="section-text">
+                    Добро пожаловать на сайт "Путешествия по России"! Здесь вы найдете информацию о самых уникальных местах нашей страны.
+                    Россия - самая большая страна в мире, и на ее территории расположено множество уникальных природных мест.
+                </p>
+            </div>
+        </section>
+
+        <!-- Popular Destinations -->
+        <section id="destinations" class="section">
+            <div class="section-content">
+                <h2 class="section-title">Популярные направления</h2>
+                
+                <h3 class="subsection-title">Топ-5 направлений для путешествий по России:</h3>
+                <ol class="destinations-list">
+                    <li>Озеро Байкал</li>
+                    <li>Камчатка</li>
+                    <li>Сочи</li>
+                    <li>Алтай</li>
+                    <li>Полуостров Крым</li>
+                </ol>
+
+                <h3 class="subsection-title">Сравнение направлений</h3>
+                <div class="table-container">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Направление</th>
+                                <th>Лучшее время для посещения</th>
+                                <th>Средняя стоимость поездки</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Озеро Байкал</td>
+                                <td>Июль-август</td>
+                                <td>50 000 руб.</td>
+                            </tr>
+                            <tr>
+                                <td>Камчатка</td>
+                                <td>Июль-сентябрь</td>
+                                <td>70 000 руб.</td>
+                            </tr>
+                            <tr>
+                                <td>Сочи</td>
+                                <td>Май-сентябрь</td>
+                                <td>90 000 руб.</td>
+                            </tr>
+                            <tr>
+                                <td>Алтай</td>
+                                <td>Июнь-август</td>
+                                <td>25 000 руб.</td>
+                            </tr>
+                            <tr>
+                                <td>Полуостров Крым</td>
+                                <td>Апрель-сентябрь</td>
+                                <td>80 000 руб.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section">
+            <div class="section-content">
+                <h2 class="section-title">Галерея</h2>
+                
+                <div class="gallery-container">
+                    <div class="gallery-item">
+                        <h3 class="gallery-title">Озеро Байкал</h3>
+                        <img src="https://avatars.mds.yandex.net/i?id=06aaa095a034afcfe9de7973e04764344b7542e8-10506067-images-thumbs&n=13" alt="Озеро Байкал" class="gallery-image">
+                        <p class="gallery-description">Озеро Байкал - самое большое престное озеро в мире</p>
+                    </div>
+                    <div class="gallery-item">
+                        <h3 class="gallery-title">Камчатка</h3>
+                        <img src="https://avatars.mds.yandex.net/i?id=c8aa074959558209e2c62c03480fe87625148474-5234808-images-thumbs&n=13" alt="Камчатка" class="gallery-image">
+                        <p class="gallery-description">Камчатка - край вулканов и гейзеров</p>
+                    </div>
+                    <div class="gallery-item">
+                        <h3 class="gallery-title">Алтай</h3>
+                        <img src="https://avatars.mds.yandex.net/i?id=54f85f518b7ea34b1c48ac8cd7e8257e358238d0-6520328-images-thumbs&n=13" alt="Алтай" class="gallery-image">
+                        <p class="gallery-description">Алтай - горный край с удивительной природой</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Planning Section -->
+        <section id="planning" class="section">
+            <div class="section-content">
+                <h2 class="section-title">Планирование путешествия</h2>
+                
+                <form id="travelForm" class="planning-form">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Ваше имя:</label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email:</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="destination" class="form-label">Выберите направление:</label>
+                        <select id="destination" name="destination" class="form-input" required>
+                            <option value="">--Выберите направление--</option>
+                            <option value="Озеро Байкал">Озеро Байкал</option>
+                            <option value="Камчатка">Камчатка</option>
+                            <option value="Золотое кольцо России">Сочи</option>
+                            <option value="Алтай">Алтай</option>
+                            <option value="Калининградская область">Полуостров Крым</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Тип путешествия:</label>
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <input type="radio" id="individual" name="tripType" value="individual" checked>
+                                <label for="individual">Индивидуальное</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="group" name="tripType" value="group">
+                                <label for="group">Групповое</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Дополнительные услуги:</label>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="guide" name="guide">
+                                <label for="guide">Гид</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="transfer" name="transfer">
+                                <label for="transfer">Трансфер</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="insurance" name="insurance">
+                                <label for="insurance">Страховка</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comments" class="form-label">Комментарии и пожелания:</label>
+                        <textarea id="comments" name="comments" rows="4" class="form-textarea"></textarea>
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="btn btn-primary">Отправить заявку</button>
+                        <button type="reset" class="btn btn-secondary">Очистить форму</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Contacts Section -->
+        <section id="contacts" class="section">
+            <div class="section-content">
+                <h2 class="section-title">Контакты</h2>
+                <p class="section-text">Свяжитесь с нами для получения дополнительной информации:</p>
+                <ul class="contacts-list">
+                    <li>• Телефон: +7 (999) 123-45-67-89</li>
+                    <li>• Email: info@travelrussia.ru</li>
+                    <li>• Адрес: Москва, ул. Путешествий, д. 11</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 Путешествия по России. Все права защищены.</p>
+    </footer>
+
+    <script>
+        document.getElementById('travelForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Форма отправлена! Спасибо за ваш запрос.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
